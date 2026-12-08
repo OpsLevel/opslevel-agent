@@ -6,6 +6,9 @@ on:
       - 'Dockerfile'
       - '.github/workflows/docker.yaml'
 
+permissions:
+  contents: read
+
 jobs:
   smoke-test:
     runs-on: ubuntu-latest
