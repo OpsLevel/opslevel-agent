@@ -1,0 +1,3 @@
+kind: Dependency
+body: 'Bump github.com/golangci/golangci-lint from 1.63.4 to 1.64.8'
+time: 2026-12-15T21:13:23.399434357Z
