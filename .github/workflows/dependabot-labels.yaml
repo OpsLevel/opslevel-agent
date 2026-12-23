@@ -5,6 +5,9 @@ on:
     types:
       - labeled
 
+permissions:
+  contents: read
+
 jobs:
   dependabot-pr-label:
     if: github.event.label.name == 'dependencies'

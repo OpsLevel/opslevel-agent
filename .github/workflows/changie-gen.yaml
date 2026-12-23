@@ -6,6 +6,9 @@ on:
     types:
       - completed
 
+permissions:
+  contents: read
+
 jobs:
   generate-changelog:
     # Privileged context (secrets available): only act on successful runs for
